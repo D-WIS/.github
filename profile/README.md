@@ -86,6 +86,7 @@ These bridges connect acquisition systems and the DWIS Blackboard. Most acquire 
 
 - [DAQBridgePanorama](https://github.com/D-WIS/DAQBridgePanorama/) — **Private** — Acquires Odfjell Panorama OPC-UA measurements and publishes the selected Main-derrick signals to the Blackboard, with source logging and engineering-unit/reference conversion.
 - [DAQBridgeSiteCom](https://github.com/D-WIS/DAQBridgeSiteCom/) — **Private** — Subscribes to Blackboard signals and exports them as ordinary OPC-UA variables on a separate destination server, preserving available units and provenance.
+- [DAQBridgePetromarWellID](https://github.com/D-WIS/DAQBridgePetromarWellID/) — **Private** — an example bridge between the different tools provided by Petromar/WellID and DWIS.
 
 ### Contextual Data
 

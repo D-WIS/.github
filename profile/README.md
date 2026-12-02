@@ -117,6 +117,8 @@ The wellbore selector establishes the active wellbore. Contextual bridges make t
 - [ServiceAdjustedWOB](https://github.com/D-WIS/ServiceAdjustedWOB/) — **Public** — a service that reads the surface and downhole WOB and that provides a consolidated WOB. The service also performs the opposite operation for recommended WOB limits, i.e., it converts into the ADCS SWOB context, WOB limits accounting for initial biases on zero WOB, effects of the block position and changes in flowrates.
 
 - [ServiceCorrectedHookLoad](https://github.com/D-WIS/ServiceCorrectedHookLoad/) — **Private** — Corrects hook-load measurements for sensor location and hoisting-system motion using sensor fusion, then publishes the corrected hook load on the Blackboard.
+- [ServiceSimpleDigitalTwin](https://github.com/D-WIS/ServiceSimpleDigitalTwin/) — **Private** — an example digital twin with transient hydraulic, transient material transport, transient mechanics, transient heat transfer and auto-calibration.
+- [ServiceSimpleSimulator](https://github.com/D-WIS/ServiceSimpleSimulator/) — **Private** — an example simulator using a transient hydraulic, transient material transport, transient mechanics and transient heat transfer models.
 
 ## Installation and Interface Specifications
 
